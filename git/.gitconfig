@@ -1,0 +1,33 @@
+[user]
+  email = mjdlemahieu@proton.me
+  name = Martin Lemahieu
+[push]
+  default = simple
+[credential]
+  helper = store
+[alias]
+  # SHORTCUTS # # # # # # # # # # # # #
+  a = add
+  s = status -s
+  st = status
+  cm = commit -m
+  co = checkout
+  cob = checkout -b
+  br = branch
+  brm = branch --merged
+  ft = fetch
+  rb = rebase
+  rbi = rebase -i
+  ps = push
+  pl = pull
+
+  # LOGS # # # # # # # # # # # # #
+  la = "!git config -l | grep alias | cut -c 7-"
+  l = log --oneline --decorate
+  ls = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%C(cyan)\\ [%cn]" --decorate
+  ll = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%C(cyan)\\ [%cn]" --decorate --numstat
+  lds = log --pretty=format:"%C(yellow)%h\\ %ad%Cred%d\\ %Creset%s%C(cyan)\\ [%cn]" --decorate --date=short
+  ldr = log --pretty=format:"%C(yellow)%h\\ %ad%Cred%d\\ %Creset%s%C(cyan)\\ [%cn]" --decorate --date=relative
+  lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
+  filelog = log -u
+  fl = log -u
